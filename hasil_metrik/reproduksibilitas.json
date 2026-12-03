@@ -1,0 +1,41 @@
+{
+ "dataset": {
+  "nama": "The Brackish Dataset (Aalborg University)",
+  "sumber": "https://www.kaggle.com/datasets/aalborguniversity/brackish-dataset",
+  "lisensi": "CC BY-SA 4.0",
+  "subset": "900 crop (fish 300, crab 300, shrimp 300)",
+  "pembagian": "per video (disjoint) 630/135/135",
+  "metadata_split": "data_crops\\metadata_crop.csv"
+ },
+ "parameter": {
+  "seed": 42,
+  "seed_noise": 2024,
+  "ukuran_input": 128,
+  "batch": 32,
+  "learning_rate": 0.001,
+  "max_epoch": 30,
+  "patience": 5,
+  "densitas_noise": 0.05,
+  "kernel_median": 3,
+  "epoch_terbaik": 2,
+  "waktu_latih_detik": 23.4,
+  "konfigurasi_uplift": "clahe224pad_aug_s7",
+  "tata_kelola_uplift": "pemilihan hanya dari validasi, set uji dipakai sekali"
+ },
+ "perangkat": {
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "mesin": "Windows-11-10.0.26200-SP0",
+  "akselerator": "CPU"
+ },
+ "versi_pustaka": {
+  "Python": "3.13.17",
+  "PyTorch": "2.15.0+cpu",
+  "OpenCV": "5.1.0",
+  "scikit-image": "0.26.0",
+  "scikit-learn": "1.9.1",
+  "NumPy": "2.5.5",
+  "pandas": "3.1.1",
+  "Matplotlib": "3.11.2",
+  "imageio-ffmpeg (ffmpeg)": "9.0.2-essentials_build-www.gyan.dev"
+ }
+}

@@ -1,0 +1,6 @@
+# Dataset mentah. Folder ini dibuat notebook saat mengunduh Brackish Dataset dari Kaggle (sekitar 208 MB).
+data/
+
+# Python
+__pycache__/
+*.pyc
